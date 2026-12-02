@@ -1,0 +1,11 @@
+{
+  "title": "RGM Bicycle Service",
+  "description": "Mobile bicycle service and repair at your home or workplace.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
