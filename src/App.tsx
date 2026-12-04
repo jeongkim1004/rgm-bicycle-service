@@ -114,7 +114,7 @@ const serviceGroups = [
   {
     name: "Additional Service",
     services: [
-      { name: "Rush service", description: "—", price: "$50" },
+      { name: "Rush service", description: "When you need it sooner than later", price: "$50" },
       { name: "Event support", description: "—", price: "Please ask" },
     ],
   },
