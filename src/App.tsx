@@ -80,7 +80,11 @@ const serviceGroups = [
         description: "Preparation for a waxed chain",
         price: "$30",
       },
-      { name: "Hot wax chain", description: "—", price: "$60" },
+      {
+        name: "Hot wax chain",
+        description: "Silca Secret Blend + Endurance Chip",
+        price: "$60",
+      },
       { name: "Hydraulic brake bleed", description: "Each", price: "$60" },
     ],
   },
