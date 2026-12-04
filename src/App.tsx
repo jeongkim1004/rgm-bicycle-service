@@ -88,7 +88,7 @@ const serviceGroups = [
     name: "Wheels & Tires",
     services: [
       { name: "Flat tire repair", description: "Each", price: "$30" },
-      { name: "Spoke replacement", description: "—", price: "$30" },
+      { name: "Spoke replacement", description: "Non-tubeless wheels, each", price: "$30" },
       { name: "Tube or tire installation", description: "Each", price: "$30" },
       { name: "Tubeless setup", description: "Each", price: "$60" },
       { name: "Wheel build", description: "Each", price: "$150" },
