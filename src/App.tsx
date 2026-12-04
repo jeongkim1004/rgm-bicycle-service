@@ -266,7 +266,7 @@ export default function App() {
 
       <main id="top">
         <section className="mx-auto grid max-w-[1440px] gap-10 px-5 pb-24 pt-28 md:px-10 lg:grid-cols-[0.94fr_1.06fr] lg:px-16 lg:py-32">
-          <div className="relative flex flex-col justify-between py-4 lg:h-[clamp(560px,50vw,767px)] lg:py-10">
+          <div className="flex flex-col py-4 lg:py-10">
             <div>
               <p className="mb-8 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.19em] text-black/50">
                 <span className="h-2 w-2 rounded-full bg-[#f05a28]" />
@@ -282,15 +282,15 @@ export default function App() {
                 room — just more time to ride.
               </p>
               <p className="mt-4 max-w-md text-[17px] leading-7 text-black/57">
-                A minimum of $60 in services is required per appointment. This amount applies toward
-                your selected services and is not an additional fee.
+                A minimum of $60 in services is required to make an appointment. This amount applies
+                toward your selected services and is not an additional fee.
                 <span className="mt-4 block">
                   Cancellations, rescheduling requests, or missed appointments with less than 24
                   hours&apos; notice are subject to a $60 fee.
                 </span>
               </p>
             </div>
-            <div className="mt-12 flex flex-wrap items-center gap-5 lg:absolute lg:inset-x-0 lg:bottom-0 lg:mt-0">
+            <div className="mt-12 flex flex-wrap items-center gap-5">
               <a
                 href="#schedule"
                 className="group inline-flex items-center gap-8 rounded-full bg-[#f05a28] px-6 py-4 text-[14px] font-semibold text-white transition-transform hover:-translate-y-0.5"
@@ -312,7 +312,6 @@ export default function App() {
               src={heroImage}
               alt="A wide view across the hills toward the city under a bright blue sky"
               className="h-full w-full object-cover"
-              style={{ objectPosition: "center calc(50% - 20px)" }}
             />
           </div>
         </section>
@@ -504,8 +503,8 @@ export default function App() {
         <div className="mx-auto flex max-w-[1312px] flex-col justify-between gap-5 text-xs text-black/45 md:flex-row md:items-center">
           <img src={rgmLogo} alt="RGM Bicycle Service" className="h-auto w-[180px]" />
           <p>
-            RGM Bicycle Service LLC is an independent business for&nbsp;&nbsp;bicycle care for homes
-            and businesses.
+            RGM Bicycle Service LLC is an independent business for bicycle care for homes and
+            businesses.
           </p>
           <a href="#top">Back to top</a>
         </div>
